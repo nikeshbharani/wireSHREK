@@ -1,0 +1,30 @@
+[package]
+name = "wireSHREK"
+version = "0.3.0"
+description = "See your network traffic flow, live"
+edition = "2021"
+rust-version = "1.92"
+default-run = "wireSHREK"
+
+[dependencies]
+eframe = { version = "0.33", default-features = false, features = ["glow", "wayland", "x11", "accesskit"] }
+egui_extras = { version = "0.33", default-features = false }
+rfd = "0.18"          # the system's own file dialogs
+pcap = "2"            # libpcap: live capture and capture files
+dns-lookup = "2"      # reverse DNS
+libc = "0.2"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+glutin = { version = "0.32", default-features = false, features = ["egl"], optional = true }
+
+[features]
+# Drives the real interface off screen: end-to-end checks and README pictures.
+offscreen = ["dep:glutin"]
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+lto = "thin"
+strip = true

@@ -1,0 +1,6 @@
+/target
+/dist
+/legacy/node_modules
+/legacy/dist
+/legacy/src-tauri/target
+*.log

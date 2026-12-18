@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -14 540 540"><title>wireSHREK</title><defs>
+<radialGradient id="skin" cx=".38" cy=".25" r=".9"><stop offset="0" stop-color="#7df0cb"/><stop offset=".5" stop-color="#35c498"/><stop offset="1" stop-color="#147a5e"/></radialGradient>
+<linearGradient id="ear" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#63e3bb"/><stop offset="1" stop-color="#1f9a77"/></linearGradient>
+</defs><g transform="translate(160 222) rotate(-47) scale(1.2 1.2)">
+<path d="M-27 34C-25 -14 -19 -44 -47 -84L47 -84C19 -44 25 -14 27 34Z" fill="url(#ear)"/>
+<ellipse cy="-84" rx="47" ry="19" fill="#8ff5d4"/><ellipse cy="-84" rx="35" ry="12" fill="#06251c"/>
+<g fill="none" stroke-width="9" stroke-linecap="round">
+<path d="M-17 -84C-18 -104 -25 -116 -33 -126" stroke="#f0a21a"/><path d="M0 -82V-118" stroke="#5c9dff"/><path d="M17 -84C18 -104 25 -116 33 -126" stroke="#ff7448"/></g>
+<circle cx="-40" cy="-139" r="8" fill="#f0a21a"/><circle cy="-137" r="8" fill="#5c9dff"/><circle cx="40" cy="-139" r="8" fill="#ff7448"/></g><g transform="translate(352 222) rotate(47) scale(-1.2 1.2)">
+<path d="M-27 34C-25 -14 -19 -44 -47 -84L47 -84C19 -44 25 -14 27 34Z" fill="url(#ear)"/>
+<ellipse cy="-84" rx="47" ry="19" fill="#8ff5d4"/><ellipse cy="-84" rx="35" ry="12" fill="#06251c"/>
+<g fill="none" stroke-width="9" stroke-linecap="round">
+<path d="M-17 -84C-18 -104 -25 -116 -33 -126" stroke="#f0a21a"/><path d="M0 -82V-118" stroke="#5c9dff"/><path d="M17 -84C18 -104 25 -116 33 -126" stroke="#ff7448"/></g>
+<circle cx="-40" cy="-139" r="8" fill="#f0a21a"/><circle cy="-137" r="8" fill="#5c9dff"/><circle cx="40" cy="-139" r="8" fill="#ff7448"/></g>
+<path d="M256 148C340 148 392 200 400 284C408 372 346 436 256 436C166 436 104 372 112 284C120 200 172 148 256 148Z" fill="url(#skin)"/>
+<ellipse cx="146" cy="330" rx="24" ry="15" fill="#f79a8f" opacity=".75"/>
+<ellipse cx="200" cy="262" rx="43" ry="47" fill="#f6fffb"/><ellipse cx="312" cy="262" rx="43" ry="47" fill="#f6fffb"/>
+<ellipse cx="211" cy="266" rx="14" ry="29" fill="#07211a"/><ellipse cx="301" cy="266" rx="14" ry="29" fill="#07211a"/>
+<circle cx="216" cy="252" r="6" fill="#fff"/><circle cx="306" cy="252" r="6" fill="#fff"/>
+<path d="M153 238C168 208 216 200 246 226L243 240C214 224 180 226 153 238Z" fill="#0d5b45"/>
+<path d="M272 190C298 160 342 160 366 188" fill="none" stroke="#0d5b45" stroke-width="15" stroke-linecap="round"/>
+<path d="M226 308C234 294 278 294 286 308C292 324 272 330 256 330C240 330 220 324 226 308Z" fill="#1d9472"/>
+<path d="M160 350C182 418 298 426 330 370" fill="none" stroke="#07211a" stroke-width="21" stroke-linecap="round"/>
+<path d="M160 350C182 418 298 426 330 370" fill="none" stroke="#ffc94d" stroke-width="12" stroke-linecap="round"/>
+<path d="M199 396L207 366L229 405Z" fill="#f6fffb" stroke="#07211a" stroke-width="5" stroke-linejoin="round"/>
+<g transform="translate(330 370) rotate(40) scale(.95)" stroke="#07211a" stroke-width="5" stroke-linejoin="round">
+<path d="M22 -24L36 -42L36 -54L22 -54Z" fill="#b9d8ce"/>
+<path d="M-11 4L-15 -18H15L11 4Z" fill="#ffc94d"/>
+<rect x="-24" y="-66" width="48" height="50" rx="5" fill="#f1fffa"/>
+<path d="M-14 -63V-46M-5 -63V-46M5 -63V-46M14 -63V-46" stroke="#e0a11b" stroke-width="5.5"/>
+<path d="M-15 -34H15" stroke="#9cc4b7" stroke-width="5" stroke-linecap="round"/></g></svg>
